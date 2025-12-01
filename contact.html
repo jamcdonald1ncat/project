@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book — Pink Arch Brow Studio</title>
+  <meta name="description" content="Book an appointment at Pink Arch Brow Studio. Choose wax, lamination, or tint and pick a date/time." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Pink Arch Brow Studio Home">Pink Arch Brow Studio<span class="logo-dot">.</span></a>
+
+      <input id="nav-toggle-4" class="nav-checkbox" type="checkbox" aria-hidden="true" />
+      <label for="nav-toggle-4" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger" aria-hidden="true"></span>
+      </label>
+
+      <nav class="primary-nav" role="navigation" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Book</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <h1>Book an appointment</h1>
+    <p>Prefer to email? hello@pinkarch.brow • Phone: (816) 555‑0147. Use the booking form below — the form uses built-in HTML validation (no JS).</p>
+
+    <form id="contactForm" class="contact-form" novalidate aria-describedby="form-instructions">
+      <div id="form-instructions" class="sr-only">Select a service, pick a preferred date/time, and provide contact details.</div>
+
+      <div class="form-row">
+        <label for="service">Service</label>
+        <select id="service" name="service" required>
+          <option value="">— Choose a service —</option>
+          <option value="wax">Eyebrow Wax — $25</option>
+          <option value="lamination">Brow Lamination — $45</option>
+          <option value="tint">Brow Tint — $20</option>
+          <option value="wax_tint">Wax + Tint — $40</option>
+          <option value="lam_wax">Lamination + Wax — $85</option>
+          <option value="sculpt">Brow Sculpt Package — $100</option>
+        </select>
+        <div class="error" id="error-service" aria-live="polite"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="date">Preferred date</label>
+        <input id="date" name="date" type="date" required />
+        <div class="error" id="error-date" aria-live="polite"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="time">Preferred time</label>
+        <input id="time" name="time" type="time" required />
+        <div class="error" id="error-time" aria-live="polite"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" required placeholder="Your full name" />
+        <div class="error" id="error-name" aria-live="polite"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="you@example.com" />
+        <div class="error" id="error-email" aria-live="polite"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="phone">Phone (optional)</label>
+        <input id="phone" name="phone" type="tel" placeholder="(816) 555‑0147" />
+        <div class="error" id="error-phone" aria-live="polite"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="message">Notes / requests (optional)</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us about previous brow work, sensitivities, or preferences."></textarea>
+        <div class="error" id="error-message" aria-live="polite"></div>
+      </div>
+
+      <div class="form-row">
+        <p><strong>Estimated price:</strong> <span id="price-summary">$0</span></p>
+        <p class="muted" style="font-size:0.95rem;">(Price updates require JS; this demo uses HTML-only.)</p>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Request booking</button>
+      <div id="form-status" class="form-status" aria-live="polite" style="margin-top:0.75rem;"></div>
+    </form>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span class="year">2025</span> Pink Arch Brow Studio</p>
+    </div>
+  </footer>
+</body>
+</html>
